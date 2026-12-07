@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these heuristics or the operational spreadsheet in your research or project, please cite this work."
+title: "Evaluation Heuristics for Software Technical Documentation with a Focus on Developer Experience"
+authors:
+  - family-names: "Parracho"
+    given-names: "Thiago"
+doi: 10.13140/RG.2.2.23631.52644
+date-released: "2026-01-01" # <-- Ajuste para a data real de publicação/defesa (AAAA-MM-DD)
+url: "https://doi.org/10.13140/RG.2.2.23631.52644"
+repository-code: "https://github.com/SEU-USUARIO/SEU-REPOSITORIO" # <-- Opcional: cole a URL do seu repositório
+keywords:
+  - developer-experience
+  - technical-documentation
+  - evaluation-heuristics
+  - documentation-quality
+  - software-engineering
+  - design-science-research
+  - dsr-artifact
+preferred-citation:
+  type: thesis
+  title: "Evaluation Heuristics for Software Technical Documentation with a Focus on Developer Experience"
+  authors:
+    - family-names: "Parracho"
+      given-names: "Thiago"
+  institution:
+    name: "Federal University of the State of Rio de Janeiro (UNIRIO)"
+  year: 2026
+  doi: 10.13140/RG.2.2.23631.52644
+  url: "https://doi.org/10.13140/RG.2.2.23631.52644"

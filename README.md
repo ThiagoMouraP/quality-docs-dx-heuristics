@@ -28,15 +28,15 @@ The artifact structures technical documentation quality across **12 heuristics**
 | :--- | :--- | :--- | :--- | :---: |
 | **DOCH1** | Make information easy to understand. | Critical | Readability - Clarity | 5 |
 | **DOCH2** | Avoid lengthy explanations and focus on the essentials. | Critical | Readability - Conciseness | 4 |
-| **DOCH3** | Deliver the complete onboarding and support journey. | Critical | Completeness - Onboarding & Support | 8 |
-| **DOCH4** | Deliver the complete technical and conceptual reference. | Critical | Completeness - Technical Reference | 8 |
-| **DOCH5** | Eliminate jargon and speak the developer's language. | Critical | Developer-Oriented Language | 9 |
-| **DOCH6** | Illustrate with code examples and real-world scenarios. | Critical | Code Examples and Support many scenarios | 11 |
-| **DOCH7** | Keep the text in sync with code evolution. | Critical | Maintainability and Up-to-dateness | 9 |
-| **DOCH8** | Eliminate access barriers and facilitate usage. | Critical | Accessibility and Ease of Use | 9 |
+| **DOCH3** | Deliver the complete onboarding and support journey. | Critical | Completeness | 8 |
+| **DOCH4** | Deliver the complete technical and conceptual reference. | Critical | Completeness | 8 |
+| **DOCH5** | Eliminate jargon and speak the developer's language. | Critical | Understandability | 9 |
+| **DOCH6** | Illustrate with code examples and real-world scenarios. | Critical | Code examples and Support many scenarios | 11 |
+| **DOCH7** | Keep the text in sync with code evolution. | Critical | Up-to-date and Traceability | 9 |
+| **DOCH8** | Eliminate access barriers and facilitate usage. | Critical | Accessibility, Usability, Ease of Use, and Format | 9 |
 | **DOCH9** | Structure the content and provide efficient search features. | Critical | Organization and Findability | 12 |
 | **DOCH10** | Enrich learning with visual and interactive resources. | Important | Graphical and Multimedia Support | 5 |
-| **DOCH11** | Be thorough and focus on real developer needs. | Critical | Accuracy, Effectiveness, Content Relevance, and Utility | 8 |
+| **DOCH11** | Be thorough and focus on real developer needs. | Critical | Preciseness, Effectiveness, Relevance of content, and Usefulness | 8 |
 | **DOCH12** | Maintain consistency of style. | Important | Consistency | 5 |
 
 ---

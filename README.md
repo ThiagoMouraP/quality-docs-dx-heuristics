@@ -2,7 +2,7 @@
 
 # Evaluation Heuristics for Software Technical Documentation with a Focus on Developer Experience (DX)
 
-This repository provides the executive overview and the **operational assessment spreadsheets (English & Portuguese)** — which together form the **artifact** developed through **Design Science Research (DSR)** in a Master's thesis focused on software technical documentation quality from a **Developer Experience (DX)** perspective.
+This repository presents the **evaluation heuristics** — the **artifact** developed through **Design Science Research (DSR)** in a Master's thesis focused on software technical documentation quality from a **Developer Experience (DX)** perspective — along with an **operational assessment spreadsheet** (available in English and Portuguese) to facilitate its practical application.
 
 📄 **Full Research Paper (DOI):** [https://doi.org/10.13140/RG.2.2.23631.52644](https://doi.org/10.13140/RG.2.2.23631.52644)  
 📊 **Assessment Spreadsheet (English):** [Download `quality-documentation-heuristics-spreadsheet.xlsx`](./quality-documentation-heuristics-spreadsheet.xlsx)  
@@ -11,7 +11,7 @@ This repository provides the executive overview and the **operational assessment
 ---
 
 ## About the Artifact
-Technical documentation is one of the primary touchpoints in a developer's journey. Guided by the **DSR** methodology, this research proposes and evaluates an artifact consisting of **12 practical evaluation heuristics (`DOCH1`–`DOCH12`)** and **93 checklist criteria** operationalized in an automated assessment spreadsheet. The instrument is designed to diagnose bottlenecks, measure documentation compliance, and guide continuous improvements across APIs, SDKs, libraries, and software systems.
+Technical documentation is one of the primary touchpoints in a developer's journey. Guided by the **DSR** approach, this research proposed and evaluated an artifact consisting of **12 practical evaluation heuristics (`DOCH1`–`DOCH12`)** and **93 checklist criteria**, operationalized through an automated spreadsheet. The instrument was designed to diagnose bottlenecks, measure compliance, and guide continuous improvements across API, SDK, library, and software system documentation.
 
 ### Target Audience
 - **Engineering Teams & Technical Writers:** To audit, benchmark, and evolve existing technical documentation.
